@@ -1,0 +1,1 @@
+* choco install mingw -params "/exception:sjlj /threads:win32"

@@ -1,1 +1,1 @@
-* choco install mingw -params "/exception:sjlj /threads:win32"
+* `choco install mingw  -params "/exception:seh /threads:win32"`
